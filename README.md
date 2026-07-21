@@ -98,31 +98,6 @@ This project analyzes student performance data to identify the key factors affec
 
 ---
 
-## 📁 Project Structure
-
-```text
-Student-Performance-Analysis/
-│
-├── Data/
-│   ├── Student_Performance_Analysis_Dataset.csv
-│   └── Student_Performance_Clean.csv
-│
-├── Python/
-│   └── Student_Performance_Analysis.ipynb
-│
-├── SQL/
-│   └── Student_Performance_Queries.sql
-│
-├── PowerBI/
-│   └── Student_Performance_Dashboard.pbix
-│
-├── Images/
-│   ├── Dashboard.png
-│   ├── Heatmap.png
-│   └── Charts.png
-│
-└── README.md
-```
 
 ---
 
