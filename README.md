@@ -86,6 +86,10 @@ This project analyzes student performance data to identify the key factors affec
 * Created drill-down reports for deeper analysis.
 
 ---
+## Power BI Dashboard Preview
+
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/d47341ef-b749-42a7-b54b-9776e2c2c573" />
+
 
 ## 📊 Key Insights
 
